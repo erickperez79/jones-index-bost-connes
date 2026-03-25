@@ -1,0 +1,44 @@
+# LaTeX auxiliary files
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.lot
+*.lof
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex(busy)
+*.pdfsync
+*.nav
+*.snm
+*.vrb
+*.bcf
+*.run.xml
+
+# Overleaf / editor files
+.Overleaf/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary / draft files
+draft_*
+old_*
+backup_*
+*_old.*
+*_backup.*
+
+# Keep these
+!*.tex
+!*.pdf
+!*.md
+!LICENSE
+!.zenodo.json

@@ -1,0 +1,41 @@
+{
+  "title": "Jones index of prime endomorphisms in the Bost–Connes system",
+  "description": "We compute the Jones index of the inclusion ρ_p(R) ⊂ e_p R e_p in the Bost–Connes system, obtaining [e_p R e_p : ρ_p(R)] = p for each prime p. This yields an operator-algebraic interpretation of the Euler product for the Riemann zeta function. We establish that the partially ordered set of subfactors {ρ_n(R)} is isomorphic to the divisibility lattice of the natural numbers with reverse order, with prime subfactors mutually perpendicular in the sense of Pimsner–Popa. The Longo–Witten entropy bound gives ΔS ≤ log p per prime, decomposing additively over prime factors for composite indices. These results, while derivable from known ingredients (Laca–Neshveyev 2004, Longo 1989, Connes–Marcolli 2008), do not appear as explicit statements in the published literature.",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-03-25",
+  "creators": [
+    {
+      "name": "Perez-Eugenio, E. F.",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0006-3228-4847"
+    }
+  ],
+  "keywords": [
+    "Bost-Connes system",
+    "Jones index",
+    "subfactors",
+    "Riemann zeta function",
+    "Euler product",
+    "divisibility lattice",
+    "Pimsner-Popa perpendicularity",
+    "operator algebras",
+    "quantum statistical mechanics",
+    "number theory"
+  ],
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://zenodo.org/records/19202700",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://zenodo.org/records/19202898",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Mathematical content verified by four independent instances of DeepSeek without project context. All 15 references verified against published sources."
+}
